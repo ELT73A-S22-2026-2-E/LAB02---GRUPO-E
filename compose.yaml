@@ -1,0 +1,28 @@
+# Configuração comum aos serviços (âncora YAML: &esp32 define, <<: *esp32 reutiliza)
+x-esp32: &esp32
+  build: .
+  image: elt73a/esp32-dev:lab02
+  working_dir: /projeto
+  volumes:
+    - .:/projeto # o repositório, dentro do container
+    - platformio:/root/.platformio # cache do toolchain entre execuções
+  environment:
+    WOKWI_CLI_TOKEN: ${WOKWI_CLI_TOKEN:-} # vem do arquivo .env (T5), nunca do Git
+
+services:
+  pio: # compilar
+    <<: *esp32
+    command: pio run
+
+  wokwi: # simular e testar o serial
+    <<: *esp32
+    command: >
+      wokwi-cli --timeout 10000 --expect-text "voltas do loop"
+      --serial-log-file evidencias/t5-serial.txt .
+
+  ci: # compilar e simular, como o CI do Lab 10
+    <<: *esp32
+    command: sh -c "pio run && wokwi-cli --timeout 10000 --expect-text 'voltas do loop' ."
+
+volumes:
+  platformio:
