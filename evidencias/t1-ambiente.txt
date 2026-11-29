@@ -1,0 +1,32 @@
+== ambiente 28/11/2026 22:34:48,66 
+PlatformIO Core, version 6.2.0
+eclipse-cdt.memory-inspector
+eclipse-cdt.serial-monitor
+github.vscode-github-actions
+ms-azuretools.vscode-containers
+ms-azuretools.vscode-docker
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-pylance
+ms-python.vscode-python-envs
+ms-vscode.cmake-tools
+ms-vscode.cpp-devtools
+ms-vscode.cpptools
+ms-vscode.cpptools-extension-pack
+ms-vscode.cpptools-themes
+platformio.platformio-ide
+stmicroelectronics.stm32-vscode-extension
+stmicroelectronics.stm32cube-ide-build-analyzer
+stmicroelectronics.stm32cube-ide-build-cmake
+stmicroelectronics.stm32cube-ide-bundles-manager
+stmicroelectronics.stm32cube-ide-clangd
+stmicroelectronics.stm32cube-ide-core
+stmicroelectronics.stm32cube-ide-debug-core
+stmicroelectronics.stm32cube-ide-debug-generic-gdbserver
+stmicroelectronics.stm32cube-ide-debug-jlink-gdbserver
+stmicroelectronics.stm32cube-ide-debug-openocd-gdbserver
+stmicroelectronics.stm32cube-ide-debug-stlink-gdbserver
+stmicroelectronics.stm32cube-ide-project-manager
+stmicroelectronics.stm32cube-ide-registers
+stmicroelectronics.stm32cube-ide-rtos
+wokwi.wokwi-vscode
